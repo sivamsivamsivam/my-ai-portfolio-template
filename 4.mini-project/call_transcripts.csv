@@ -1,0 +1,43 @@
+
+call_id,agent_id,call_date,duration_sec,transcript,resolved
+C001,A101,2026-12-01,320,"Agent: Good morning! Customer: My order is delayed. Agent: I'm sorry for the delay. Can I have your order ID? Agent: Your order will arrive tomorrow. Thank you for calling.",Yes
+C002,A102,2026-12-01,250,"Customer: My internet is not working. Agent: Hello! Please share your account number. Agent: I understand your problem. I have restarted your connection. Customer: It works now. Agent: Goodbye.",Yes
+C003,A103,2026-12-02,410,"Customer: I want a refund. Agent: Hello. I understand your concern. Please provide your order number. Customer: 12345. Agent: Your refund request has been submitted.",Yes
+C004,A101,2026-12-02,180,"Customer: Where is my package? Agent: It is delayed. Customer: Okay.",No
+C005,A102,2026-12-03,360,"Agent: Welcome! Customer: I cannot log in. Agent: I'm sorry for the inconvenience. Please verify your email. Agent: I reset your password. Is there anything else I can help with? Goodbye.",Yes
+C006,A103,2026-12-03,290,"Agent: Hello! Customer: My payment failed. Agent: Please share your transaction ID. Agent: I understand this is frustrating. Your payment was successful. Thank you for calling.",Yes
+C007,A104,2026-12-04,220,"Customer: I need to change my address. Agent: Hello. Please share your order ID. Agent: Your address has been updated.",Yes
+C008,A105,2026-12-04,450,"Agent: Good afternoon! Customer: My product is damaged. Agent: I'm sorry about that. Can you share your order number? Agent: I have arranged a replacement. Thank you for contacting us.",Yes
+C009,A101,2026-12-05,150,"Customer: I have a complaint. Agent: What is it? Customer: My delivery is late. Agent: Wait for two days.",No
+C010,A102,2026-12-05,330,"Agent: Hello! Customer: I forgot my password. Agent: I understand. Please verify your registered email. Agent: Your password has been reset. Is there anything else I can help you with? Goodbye.",Yes
+C011,A103,2026-12-06,280,"Agent: Good morning! Customer: I want to cancel my subscription. Agent: May I verify your account ID? Agent: I understand your decision. Your subscription is cancelled. Thank you.",Yes
+C012,A104,2026-12-06,390,"Customer: My bill is incorrect. Agent: Hello! I am sorry for the confusion. Please share your customer ID. Agent: I corrected the bill. Goodbye.",Yes
+C013,A105,2026-12-07,310,"Agent: Welcome! Customer: My card payment was charged twice. Agent: I understand your concern. Please provide your transaction ID. Agent: I have raised a refund request. Thank you for calling.",Yes
+C014,A101,2026-12-07,200,"Customer: I cannot access my account. Agent: Try again later.",No
+C015,A102,2026-12-08,340,"Agent: Good afternoon! Customer: My delivery is late. Agent: I'm sorry for the delay. Can you provide your tracking ID? Agent: Your package is out for delivery. Have a nice day.",Yes
+C016,A103,2026-12-08,260,"Customer: I want to return my product. Agent: Hello! Please share your order number. Agent: I understand. Your return request is accepted.",Yes
+C017,A104,2026-12-09,420,"Agent: Good morning! Customer: My internet is slow. Agent: I understand how frustrating that is. Can you verify your account ID? Agent: I have fixed the connection. Thank you for calling.",Yes
+C018,A105,2026-12-09,190,"Customer: My order is missing. Agent: Give me your order ID. Customer: 456. Agent: I cannot help.",No
+C019,A101,2026-12-10,350,"Agent: Hello! Customer: I need a refund. Agent: I'm sorry for the issue. Please provide your transaction ID. Agent: Your refund has been processed. Goodbye.",Yes
+C020,A102,2026-12-10,300,"Agent: Welcome! Customer: My account is locked. Agent: Please verify your email address. Agent: I have unlocked your account. Is there anything else I can help with?",Yes
+C021,A103,2026-12-11,240,"Customer: I received the wrong item. Agent: Hello! I apologize for the mistake. Please share your order ID. Agent: I arranged the correct item for delivery. Thank you.",Yes
+C022,A104,2026-12-11,370,"Agent: Good morning! Customer: My service is not working. Agent: I understand your frustration. Please verify your account. Agent: Your service is restored. Have a good day.",Yes
+C023,A105,2026-12-12,160,"Customer: I want to know my order status. Agent: Check online.",No
+C024,A101,2026-12-12,400,"Agent: Hello! Customer: I was charged extra. Agent: I'm sorry about that. Can you provide your invoice number? Agent: The extra charge has been refunded. Thank you for contacting us.",Yes
+C025,A102,2026-12-13,290,"Agent: Good afternoon! Customer: My account details need updating. Agent: Please verify your registered phone number. Agent: Your details are updated. Goodbye.",Yes
+C026,A103,2026-12-13,330,"Customer: I cannot download my invoice. Agent: Hello! I understand your concern. Please provide your customer ID. Agent: I have emailed your invoice. Thank you.",Yes
+C027,A104,2026-12-14,210,"Customer: My order is delayed. Agent: Wait. Customer: When will it arrive? Agent: I don't know.",No
+C028,A105,2026-12-14,380,"Agent: Welcome! Customer: I need technical support. Agent: I'm sorry you're facing this issue. Please verify your account ID. Agent: I fixed the technical issue. Is there anything else I can help you with? Goodbye.",Yes
+C029,A101,2026-12-15,270,"Agent: Good morning! Customer: I want to update my email. Agent: Please verify your account. Agent: Your email has been updated. Thank you.",Yes
+C030,A102,2026-12-15,310,"Customer: I received a damaged package. Agent: Hello! I'm sorry for the inconvenience. Please share your order ID. Agent: A replacement has been arranged. Have a nice day.",Yes
+C031,A103,2026-12-15,140,"Customer: My payment failed. Agent: Try again.",No
+C032,A104,2026-12-15,360,"Agent: Hello! Customer: I need help with my subscription. Agent: I understand. Please verify your customer ID. Agent: Your subscription has been updated. Thank you for calling.",Yes
+C033,A105,2026-12-15,290,"Agent: Good morning! Customer: My delivery address is wrong. Agent: I'm sorry for the trouble. Please share your order number. Agent: Your address has been corrected. Goodbye.",Yes
+C034,A101,2026-12-15,230,"Customer: I want to complain. Agent: Hello. Customer: Nobody helped me. Agent: Okay.",No
+C035,A102,2026-12-15,420,"Agent: Good afternoon! Customer: My internet keeps disconnecting. Agent: I understand how frustrating that is. Please verify your account. Agent: I have resolved the connection issue. Thank you for calling.",Yes
+C036,A103,2026-12-15,320,"Agent: Welcome! Customer: I need a refund for my order. Agent: Please provide your order ID. Agent: Your refund has been approved. Is there anything else I can help with? Goodbye.",Yes
+C037,A104,2026-12-15,175,"Customer: I cannot log in. Agent: What is your email? Customer: user@example.com Agent: Try resetting your password.",No
+C038,A105,2026-12-15,350,"Agent: Hello! Customer: My order was cancelled unexpectedly. Agent: I'm sorry for the inconvenience. Please share your order ID. Agent: I have placed a new order for you. Thank you.",Yes
+C039,A101,2026-12-15,300,"Agent: Good morning! Customer: I need help with billing. Agent: Please verify your customer ID. Agent: I understand your concern. Your billing issue has been corrected. Have a nice day.",Yes
+C040,A102,2026-12-15,260,"Customer: I want to speak to a manager. Agent: Hello. Customer: I am unhappy with the service. Agent: I will transfer your call.",No
+
